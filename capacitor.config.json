@@ -1,0 +1,13 @@
+{
+  "appId": "com.flavrapp.mobile",
+  "appName": "Flavr",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    }
+  }
+}
